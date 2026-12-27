@@ -9,7 +9,6 @@ import { Stage } from "./stage";
 
 export function ProfilePage({ lang }: { lang: Lang }) {
   const { hero, nav, career, crossborder, payments, stack, ai, projects, contact, otherLang } = CONTENT[lang];
-  const entries = career.entries.filter((entry) => !entry.pending || process.env.NODE_ENV === "development");
   const structuredData = JSON.stringify(buildStructuredData(lang)).replace(/</g, "\\u003c");
 
   return (
@@ -40,8 +39,8 @@ export function ProfilePage({ lang }: { lang: Lang }) {
               <p>{career.about}</p>
             </div>
             <ol className="jobs">
-              {entries.map((entry) => (
-                <li key={entry.title} className={entry.pending ? "pending" : undefined}>
+              {career.entries.map((entry) => (
+                <li key={entry.title}>
                   <span className="when">{entry.when}</span>
                   <h3>{entry.title}</h3>
                   <p>{entry.text}</p>

@@ -13,8 +13,6 @@ export interface CareerEntry {
   title: string;
   when: string;
   text: string;
-  /** Shown in development only, until the real data is filled in. */
-  pending?: true;
 }
 
 export interface Project {

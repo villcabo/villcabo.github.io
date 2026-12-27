@@ -53,6 +53,7 @@ export function buildStructuredData(lang: Lang) {
       image: `${SITE_URL}/avatar.jpg`,
       jobTitle: meta.jobTitle,
       worksFor: { "@type": "Organization", name: "Síntesis" },
+      alumniOf: { "@type": "CollegeOrUniversity", name: "Universidad Autónoma Gabriel René Moreno" },
       homeLocation: { "@type": "Country", name: "Bolivia" },
       knowsAbout: [...Object.values(STACK_ITEMS).flat(), "Cross-border payments", "AI agents"],
       sameAs: [PROFILE.github, PROFILE.linkedin, PROFILE.x],

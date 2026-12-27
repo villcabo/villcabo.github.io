@@ -21,12 +21,21 @@ export const es: Content = {
     entries: [
       {
         title: "Síntesis",
-        when: "Hoy",
-        text: "Ingeniero full-stack. Plataformas de pago con Spring Boot y Angular, entre ellas Crossborder Connect.",
+        when: "2021 – hoy",
+        text: "Coordinador de proyectos. Lideré Crossborder Connect y sigo programando los componentes críticos.",
       },
-      { title: "Empresa anterior", when: "Años", text: "Dato por completar: cargo y un logro.", pending: true },
-      { title: "Primer trabajo", when: "Años", text: "Dato por completar: cargo y un logro.", pending: true },
-      { title: "Estudios", when: "Año", text: "Dato por completar: título y universidad.", pending: true },
+      { title: "Vulcan", when: "2017 – 2020", text: "Gerente de proyectos en La Paz." },
+      { title: "New Vision Data", when: "2016 – 2017", text: "Desarrollador full-stack con Spring Boot y Angular." },
+      {
+        title: "Primeros años",
+        when: "2013 – 2016",
+        text: "Aplicaciones web con Java en Micrium, Dualbiz y Humans Software Factory.",
+      },
+      {
+        title: "UAGRM",
+        when: "2014",
+        text: "Ingeniería informática y diplomado en gerencia de proyectos de software.",
+      },
     ],
   },
   crossborder: {

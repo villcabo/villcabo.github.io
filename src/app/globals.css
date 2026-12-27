@@ -195,9 +195,6 @@ h1 {
 .jobs p {
   color: var(--soft);
 }
-.jobs .pending {
-  opacity: 0.55;
-}
 .seg {
   display: flex;
   gap: 0.4rem;
@@ -483,10 +480,8 @@ ol {
     font-size: 1.25rem;
   }
   .jobs .when {
-    float: none;
-    display: block;
-    margin: 0;
-    line-height: 1.4;
+    font-size: 1rem;
+    line-height: 1.55rem;
   }
   .jobs p {
     font-size: 1rem;
@@ -507,6 +502,8 @@ ol {
   }
 }
 
-.jobs li:only-child {
-  margin-block: auto;
+@media (max-width: 54rem) and (max-height: 46rem) {
+  .bio p {
+    display: none;
+  }
 }

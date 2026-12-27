@@ -21,12 +21,21 @@ export const en: Content = {
     entries: [
       {
         title: "Síntesis",
-        when: "Today",
-        text: "Full-stack engineer. Payment platforms with Spring Boot and Angular, Crossborder Connect among them.",
+        when: "2021 – today",
+        text: "Project coordinator. I led Crossborder Connect and still code the critical components.",
       },
-      { title: "Previous company", when: "Years", text: "To be completed: role and one achievement.", pending: true },
-      { title: "First job", when: "Years", text: "To be completed: role and one achievement.", pending: true },
-      { title: "Education", when: "Year", text: "To be completed: degree and university.", pending: true },
+      { title: "Vulcan", when: "2017 – 2020", text: "Project manager in La Paz." },
+      { title: "New Vision Data", when: "2016 – 2017", text: "Full-stack developer with Spring Boot and Angular." },
+      {
+        title: "Early years",
+        when: "2013 – 2016",
+        text: "Web applications in Java at Micrium, Dualbiz and Humans Software Factory.",
+      },
+      {
+        title: "UAGRM",
+        when: "2014",
+        text: "Computer engineering degree and a diploma in software project management.",
+      },
     ],
   },
   crossborder: {

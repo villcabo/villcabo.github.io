@@ -19,6 +19,4 @@ bun run preview    # serves out/ on http://localhost:4173
 | `src/stage/` | The 3D card: geometry, textures and the pose for each section |
 | `src/lib/seo.ts` | Metadata, language alternates and structured data |
 
-Career entries marked `pending` in `src/content/` show up in development only.
-
 Pushing to `main` builds and publishes through `.github/workflows/deploy.yml`. In the repository settings, Pages must use **GitHub Actions** as its source.
