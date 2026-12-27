@@ -1,0 +1,509 @@
+:root {
+  --light: #eceef0;
+  --shade: #c9ced3;
+  --ink: #1b2026;
+  --soft: #535c66;
+  --line: #b4bbc2;
+  --pad: clamp(1.25rem, 5.5vw, 6rem);
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  font:
+    400 1.125rem/1.6 var(--font-sans),
+    sans-serif;
+  color: var(--ink);
+  background: var(--light);
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 5px;
+}
+.stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100svh;
+  background: radial-gradient(ellipse 90% 80% at 62% 38%, #fbfcfc, var(--light) 38%, var(--shade));
+}
+main {
+  position: relative;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), sans-serif;
+}
+.top {
+  position: fixed;
+  z-index: 5;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100% - 2rem, 68rem);
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  padding: 0.45rem 1.4rem 0.45rem 0.5rem;
+  border-radius: 99px;
+  background: rgb(250 251 252/0.86);
+  backdrop-filter: blur(20px) saturate(1.4);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255/0.8),
+    0 10px 30px -12px rgb(27 32 38/0.35);
+}
+.top a {
+  text-decoration: none;
+}
+.top nav {
+  margin-left: auto;
+  display: flex;
+  gap: 1.8rem;
+}
+.top nav a:hover {
+  text-decoration: underline;
+}
+.me {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.me img {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  display: block;
+}
+.top .lang:hover {
+  text-decoration: underline;
+}
+.scene {
+  min-height: 100svh;
+  padding: 0 var(--pad);
+  display: grid;
+  align-items: center;
+  position: relative;
+}
+.copy {
+  max-width: 31rem;
+}
+.hero {
+  align-items: end;
+  padding-bottom: clamp(2.5rem, 7vh, 5rem);
+}
+.hero .copy {
+  max-width: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 2rem;
+}
+h1 {
+  font-weight: 400;
+  font-size: clamp(2.6rem, 5.6vw, 6rem);
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+  max-width: 13ch;
+  text-wrap: balance;
+}
+.hero p {
+  font-size: 1.25rem;
+  line-height: 1.45;
+  max-width: 26ch;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-top: 1.3rem;
+  white-space: nowrap;
+}
+.button {
+  background: var(--ink);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: 99px;
+  font-weight: 500;
+  transition: background 0.25s;
+}
+.button:hover {
+  background: #3a434d;
+}
+.career {
+  min-height: 190svh;
+  align-items: start;
+}
+.career .copy {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  max-width: none;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.bio {
+  max-width: 25rem;
+}
+.jobs {
+  height: 62svh;
+  margin-top: 5svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-left: 4.6rem;
+}
+.jobs li {
+  position: relative;
+  max-width: 27rem;
+}
+.jobs li::before {
+  content: "";
+  position: absolute;
+  left: -3.6rem;
+  top: 0.95rem;
+  width: 2.8rem;
+  height: 1px;
+  background: var(--ink);
+}
+.jobs h3 {
+  font:
+    500 1.55rem/1.25 var(--font-display),
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+.jobs .when {
+  float: right;
+  color: var(--soft);
+  margin-left: 1rem;
+  line-height: 1.95rem;
+}
+.jobs p {
+  color: var(--soft);
+}
+.seg {
+  display: flex;
+  gap: 0.4rem;
+  margin: 1.8rem 0 1.4rem;
+}
+.seg button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 0.4rem 1.1rem;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.seg [aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.flow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.flow p {
+  border-top: 2px solid var(--ink);
+  padding-top: 0.7rem;
+  color: var(--soft);
+  line-height: 1.35;
+}
+.flow b {
+  display: block;
+  color: var(--ink);
+  font:
+    500 1.5rem/1.3 var(--font-display),
+    sans-serif;
+}
+h2 {
+  font-weight: 400;
+  font-size: clamp(2.3rem, 4.4vw, 4.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  margin-bottom: 1.4rem;
+  text-wrap: balance;
+}
+.right .copy {
+  justify-self: end;
+}
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+.payments li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--line);
+}
+.payments span {
+  color: var(--soft);
+  text-align: right;
+}
+.stack {
+  min-height: 210svh;
+  align-items: start;
+}
+.stack .copy {
+  position: sticky;
+  top: 17svh;
+  max-width: 22rem;
+}
+.labels li {
+  padding: 0.6rem 0;
+  line-height: 1.35;
+}
+[data-stage="ready"] .labels {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+[data-stage="ready"] .labels li {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 20rem;
+  padding: 0 0 0 1rem;
+}
+[data-stage="ready"] .labels li::before {
+  content: "";
+  position: absolute;
+  left: -2.4rem;
+  top: 0.75rem;
+  width: 2.8rem;
+  height: 1px;
+  background: var(--ink);
+}
+.labels h3 {
+  display: block;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+.labels span {
+  color: var(--soft);
+  font-size: 1rem;
+}
+.projects {
+  position: relative;
+  background: #1f252b;
+  color: #e9ecee;
+  padding: clamp(5rem, 10vw, 9rem) var(--pad);
+}
+.projects ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: clamp(2rem, 6vw, 7rem);
+  margin-top: 3rem;
+}
+.projects a {
+  display: block;
+  padding: 1.7rem 0 2rem;
+  border-top: 1px solid #48525c;
+  text-decoration: none;
+  background: linear-gradient(#e9ecee, #e9ecee) 0 0/0 1px no-repeat;
+  transition: background-size 0.6s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+.projects a:hover,
+.projects a:focus-visible {
+  background-size: 100% 1px;
+}
+.projects h3 {
+  font:
+    400 clamp(1.5rem, 2.3vw, 2.2rem)/1.15 var(--font-display),
+    sans-serif;
+  letter-spacing: -0.025em;
+}
+.projects li span {
+  float: right;
+  color: #aab4bd;
+}
+.projects p {
+  color: #c3cad0;
+  max-width: 42ch;
+  margin-top: 0.4rem;
+}
+.projects a:focus-visible {
+  outline-color: #fff;
+}
+.harness .copy {
+  max-width: 35rem;
+}
+.harness .copy > p {
+  max-width: 33rem;
+}
+.harness .seg {
+  flex-wrap: wrap;
+}
+.harness .seg button {
+  padding-inline: 1rem;
+}
+.parts {
+  font:
+    400 1.35rem/1.4 var(--font-display),
+    sans-serif;
+  min-height: 4.3em;
+  max-width: 27em;
+}
+.all {
+  display: inline-block;
+  margin-top: 2.4rem;
+  font-size: 1.15rem;
+}
+.links {
+  display: flex;
+  gap: 1.8rem;
+  margin-top: 1.6rem;
+  font-size: 1.2rem;
+}
+@media (max-width: 54rem) {
+  .scene {
+    align-items: end;
+    padding-bottom: 3rem;
+  }
+  .hero .copy {
+    flex-direction: column;
+    align-items: start;
+    gap: 1.2rem;
+  }
+  .right .copy {
+    justify-self: start;
+  }
+  .stack {
+    align-items: start;
+    min-height: 220svh;
+  }
+  .stack .copy {
+    top: 5rem;
+  }
+  .stack .copy > p {
+    display: none;
+  }
+  .labels li {
+    line-height: 1.2;
+  }
+  [data-stage="ready"] .labels li {
+    padding-left: 0.7rem;
+  }
+  .labels span {
+    font-size: 0.875rem;
+  }
+  .labels h3 {
+    font-size: 1rem;
+  }
+  [data-stage="ready"] .labels li::before {
+    width: 1.4rem;
+    left: -1rem;
+  }
+  .projects ul {
+    grid-template-columns: 1fr;
+  }
+  .harness .seg {
+    margin: 1rem 0;
+  }
+  .harness .seg button {
+    padding: 0.3rem 0.8rem;
+  }
+  .harness h2 {
+    margin-bottom: 0.8rem;
+  }
+  .harness p {
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+  .harness .parts p {
+    font-size: 1.1rem;
+  }
+  .top {
+    gap: 1rem;
+  }
+  .top nav {
+    display: none;
+  }
+  .top .lang {
+    margin-left: auto;
+  }
+  .hero p {
+    font-size: 1.125rem;
+  }
+  .scene.career {
+    align-items: start;
+    padding-bottom: 0;
+  }
+  .career .copy {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    padding-top: 6.4rem;
+    gap: 1.4rem;
+  }
+  .bio h2 {
+    margin-bottom: 0.8rem;
+  }
+  .bio p {
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+  .jobs {
+    height: auto;
+    margin-top: 0;
+    align-self: stretch;
+    margin-bottom: 3.5rem;
+    padding-left: 3.7rem;
+  }
+  .jobs li::before {
+    left: -2.2rem;
+    width: 1.7rem;
+  }
+  .jobs h3 {
+    font-size: 1.25rem;
+  }
+  .jobs .when {
+    font-size: 1rem;
+    line-height: 1.55rem;
+  }
+  .jobs p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+}
+.lost {
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+  justify-items: start;
+  gap: 1.4rem;
+  padding: var(--pad);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (max-width: 54rem) and (max-height: 46rem) {
+  .bio p {
+    display: none;
+  }
+}
